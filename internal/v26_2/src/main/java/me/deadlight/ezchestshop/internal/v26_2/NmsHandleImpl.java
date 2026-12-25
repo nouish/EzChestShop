@@ -46,8 +46,11 @@ public final class NmsHandleImpl implements NmsHandle {
     private static final Map<Integer, Entity> entities = new HashMap<>();
 
     @Override
+    @SuppressWarnings({
+        // Accesses Bukkit's UnsafeValues.
+        "deprecation"
+    })
     public int nextEntityId(World world) {
-        // noinspection deprecation
         return Bukkit.getUnsafe().nextEntityId(world);
     }
 
