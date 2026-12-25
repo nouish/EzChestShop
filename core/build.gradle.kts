@@ -28,8 +28,8 @@ dependencies {
     implementation("org.bstats:bstats-bukkit:3.2.1")
 
     // Optional integrations
-    compileOnly("net.coreprotect:coreprotect:24.0")
     compileOnly("com.palmergames.bukkit.towny:towny:0.103.3.1")
+    compileOnly("net.coreprotect:coreprotect:25.0")
     compileOnly("com.github.Slimefun:Slimefun4:RC-37")
     compileOnly("net.alex9849.advancedregionmarket:advancedregionmarket:3.5.5")
     compileOnly("me.clip:placeholderapi:2.12.3")
