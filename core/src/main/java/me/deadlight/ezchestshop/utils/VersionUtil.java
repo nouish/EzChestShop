@@ -18,6 +18,7 @@ public final class VersionUtil {
     private VersionUtil() {}
 
     public enum MinecraftVersion {
+        v26_4_1(5141, "26.4.1", "me.deadlight.ezchestshop.internal.v26_3.NmsHandleImpl"),
         v26_4(5136, "26.4", "me.deadlight.ezchestshop.internal.v26_3.NmsHandleImpl"),
         v26_3(5023, "26.3", "me.deadlight.ezchestshop.internal.v26_3.NmsHandleImpl"),
         v26_2(4903, "26.2", "me.deadlight.ezchestshop.internal.v26_2.NmsHandleImpl"),

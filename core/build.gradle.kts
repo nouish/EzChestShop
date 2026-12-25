@@ -40,7 +40,7 @@ tasks {
     processResources {
         filesMatching("plugin.yml") {
             filter {
-                it.replace("\${project.version}", version.toString())
+                it.replace($$"${project.version}", version.toString())
             }
         }
     }
